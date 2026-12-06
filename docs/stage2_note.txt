@@ -13,4 +13,4 @@ Stage 2 Milestone Note
 - In move(), when energy reaches 0 after the movement cost or a hazard penalty, the game immediately transitions to DEFEAT and returns before applying further tile effects on that step, keeping defeat handling consistent and preventing post-defeat state changes.
 
 4. External Assistance:
-- Used AI assistance (Gemini) for debugging, Git workflow guidance, and milestone note drafting; all assistance records are compiled into a single help PDF.
+- Used AI assistance (Gemini) strictly for file organization and GitHub upload steps; assistance records are compiled into a single help PDF.
