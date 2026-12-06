@@ -1,0 +1,16 @@
+Stage 2 Milestone Note
+
+1. Completed Requirements:
+- Implemented map generation (5x5 to 12x12 bounds, starting energy = 4 * rows * cols, 'S' at (0,0), and random placement of 1 'X', 3 'R', 3 'H', and 1 'C' on distinct empty tiles).
+- Implemented defensive map copying (getMap()) and console rendering (renderMap()) showing '@' at the current player position.
+- Implemented movement and state transitions in move() (U, D, L, R, boundary checks, energy cost, zero-energy immediate DEFEAT, relic/cache/hazard effects, and VICTORY/ABANDONED on 'X'), plus the Main console loop and GitHub push.
+
+2. Known Issues / Remaining Work:
+- Result persistence and history/summary features are planned for later stages, and execute() remains a placeholder in Stage 2.
+- Loose compiled .class files in src were left untracked locally rather than staged into the commit.
+
+3. Design Decision:
+- In move(), when energy reaches 0 after the movement cost or a hazard penalty, the game immediately transitions to DEFEAT and returns before applying further tile effects on that step, keeping defeat handling consistent and preventing post-defeat state changes.
+
+4. External Assistance:
+- Used AI assistance (Gemini) for debugging, Git workflow guidance, and milestone note drafting; all assistance records are compiled into a single help PDF.
