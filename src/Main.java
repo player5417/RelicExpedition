@@ -54,7 +54,7 @@ public class Main {
             }
         }
     }
-
+    // Console flow delegates game state and rules to Expedition
     private static void playExpedition(Scanner scanner, Expedition expedition) {
         System.out.println("\nExpedition started! Moves: U (Up), D (Down), L (Left), R (Right), Q (Quit to menu).");
 
