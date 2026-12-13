@@ -1,0 +1,23 @@
+
+Stage 3 Milestone Note
+
+1. Completed Requirements:
+
+- Reviewed class responsibilities and encapsulation in Expedition so object state remains independent across separate instances.
+- Ensured getMap() returns a defensive copy of the terrain so external mutations to returned arrays or rows do not affect internal state.
+- Verified startNewGame() full state reset on valid dimensions and unchanged state on invalid dimensions while preserving Stage 2 gameplay behavior and keeping execute() as a placeholder.
+
+2. Known Issues / Remaining Work:
+
+- Result persistence and execute() command handling remain for later stages.
+- Loose compiled .class files in src remain untracked locally rather than committed to the repository.
+
+3. Design Decision:
+
+- Copied each row of the internal map with Arrays.copyOf inside getMap() and centralized initial state reset logic so external callers cannot alter internal terrain state and new games start cleanly without leftover values.
+
+4. External Assistance:
+
+- Used AI assistance (Gemini) strictly for file organization and GitHub upload steps; assistance records are compiled into a single help PDF.
+
+
