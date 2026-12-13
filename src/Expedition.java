@@ -13,6 +13,10 @@ public class Expedition {
     private String status;
 
     public Expedition() {
+        resetToInitialState();
+    }
+
+    private void resetToInitialState() {
         this.map = new char[0][0];
         this.row = -1;
         this.column = -1;
@@ -29,7 +33,7 @@ public class Expedition {
             return false;
         }
 
-        Random random = new Random(System.currentTimeMillis());
+        Random random = new Random();
         char[][] newMap = new char[rows][cols];
 
         for (int r = 0; r < rows; r++) {
